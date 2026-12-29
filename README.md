@@ -8,6 +8,7 @@
 - Install oh-my-zsh
    - Install alias-tips: https://github.com/djui/alias-tips
 - Symlink files via symlink-dotfiles script
+- Install tool versions (`mise install`)
 - Configure 1Password for commit signing
 - VPN
 - Setup iterm config file

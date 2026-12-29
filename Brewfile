@@ -6,8 +6,8 @@ brew "zstd"
 brew "arp-scan"
 # Distributed revision control system
 brew "git"
-# Extendable version manager with support for Ruby, Node.js, Erlang & more
-brew "asdf"
+# Polyglot tool version manager (dev tools, env vars, tasks)
+brew "mise"
 # Improved shell history for zsh, bash, fish and nushell
 brew "atuin"
 # Cryptography and SSL/TLS Toolkit
@@ -98,8 +98,6 @@ brew "peco"
 brew "poetry"
 # Protocol buffers (Google's data interchange format)
 brew "protobuf@29"
-# Python version management
-brew "pyenv"
 # Rsync for cloud storage
 brew "rclone"
 # Search tool like grep and The Silver Searcher

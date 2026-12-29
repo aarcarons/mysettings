@@ -12,6 +12,7 @@ DOT_FILE_NAMES=(
     ".zshrc_aliases"
     "Brewfile"
     ".git_aliases"
+    ".config/mise/config.toml"
 )
 
 link_dotfiles() {
@@ -31,6 +32,7 @@ link_dotfiles() {
             mv "$target_file" "$backup_file"
         fi
 
+        mkdir -p "$(dirname "$target_file")"
         ln -sf -v "$source_file" "$target_file"
     done
 }

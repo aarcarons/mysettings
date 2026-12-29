@@ -17,11 +17,6 @@ if [ -f $_ZSH_LOCAL_SETTING ]; then
     source $_ZSH_LOCAL_SETTING
 fi
 
-# pyenv
-export PYENV_ROOT="$HOME/.pyenv"
-[[ -d $PYENV_ROOT/bin ]] && export PATH="$PYENV_ROOT/bin:$PATH"
-eval "$(pyenv init -)"
-
 # PATH exports
 PATH="$HOME/source/mysettings/scripts:$PATH"
 PATH="$HOME/source/mysettings/tq:$PATH"
@@ -53,7 +48,8 @@ fi
 
 source ~/.zshrc_aliases
 
-source "$BREW_PREFIX/opt/asdf/libexec/asdf.sh"
+# Tool versions (global config: .config/mise/config.toml)
+eval "$(mise activate zsh)"
 
 # 1password
 export SSH_AUTH_SOCK=~/Library/Group\ Containers/2BUA8C4S2C.com.1password/t/agent.sock
