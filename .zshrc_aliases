@@ -1,6 +1,6 @@
 # This script is sourced from .zshrc
 
-alias ls="eza"
+alias ls="eza --all --long --header --group-directories-first --sort=modified --reverse"
 alias ll="eza --all --long --header --group-directories-first --sort=modified --reverse"
 alias g=git
 
